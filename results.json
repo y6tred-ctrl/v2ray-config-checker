@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-26T08:00:11.465366",
+  "timestamp": "2026-12-26T14:46:39.738936",
   "total_repos": 9,
   "working_repos": 6,
   "total_configs": 0,
@@ -8,38 +8,38 @@
     {
       "repo": "barry-far/V2ray-Config",
       "url": "https://github.com/barry-far/V2ray-Config",
-      "stars": 2934,
-      "updated": "2026-12-26T07:26:02Z"
+      "stars": 2935,
+      "updated": "2026-12-26T14:26:21Z"
     },
     {
       "repo": "MohammadBahemmat/V2ray-Collector",
       "url": "https://github.com/MohammadBahemmat/V2ray-Collector",
       "stars": 99,
-      "updated": "2026-12-26T07:56:59Z"
+      "updated": "2026-12-26T14:43:44Z"
     },
     {
       "repo": "MatinGhanbari/v2ray-configs",
       "url": "https://github.com/MatinGhanbari/v2ray-configs",
       "stars": 734,
-      "updated": "2026-12-26T04:32:04Z"
+      "updated": "2026-12-26T12:24:21Z"
     },
     {
       "repo": "miladtahanian/V2RayCFGDumper",
       "url": "https://github.com/miladtahanian/V2RayCFGDumper",
       "stars": 242,
-      "updated": "2026-12-26T01:59:38Z"
+      "updated": "2026-12-26T08:28:05Z"
     },
     {
       "repo": "SoliSpirit/SolVPN",
       "url": "https://github.com/SoliSpirit/SolVPN",
       "stars": 64,
-      "updated": "2026-12-26T06:30:31Z"
+      "updated": "2026-12-26T14:30:37Z"
     },
     {
       "repo": "cook369/proxy-collect",
       "url": "https://github.com/cook369/proxy-collect",
       "stars": 9,
-      "updated": "2026-12-26T07:08:14Z"
+      "updated": "2026-12-26T12:46:41Z"
     }
   ]
 }
